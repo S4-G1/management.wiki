@@ -1,11 +1,11 @@
-# Super viser contract
-- Der skal laves en gennemgang og dagsorden til hvert vejledermøde. Det skal sendes til vejleder senest fredag kl. **23.59**.
-- Alt skal så vidt muligt holdes i GitHub.
-- Vejleder læser alle dokumenter og materialer igennen, vi sender, og dette skal gøres før vejledermødet.
-- Vi tager ansvar for eget studie, og står selv for fremmøde til undervisning.
-- Vejledermøde er som udgangspunkt hver Friday kl. **11.15**.
-  - Hvis tidspunktet ændres aftales det med vejleder via mail.
-- Vejleder gør gruppen opmærksom på om gruppearbejdet er på afveje, samt at eventuelle deadlines ikke overholdes, så gruppen kan nå i mål uden konflikter.
-- Vejleder giver besked via mail hvis han bliver forhindret i at afholde vejledermøde, eller hvis tidspunktet bliver ændret.
-- Hvis gruppen skulle blive utilfreds med vejleders indsats, skal dette håndteres hurtigst muligt.
-- Hvis gruppen kommer på afveje i forhold til samarbejdsaftalen, skal vejleder være i stand til at vejlede gruppen gennem eventuelle konflikter.
+# Supervisor contract
+- An agenda for each supervisor meeting must be made and sent to the supervisor by **23:59** PM Friday
+- Documents, planning, etc. should be managed via GitHub
+- Supervisor should read all documents and materials, sent by the group, before supervisor meeting
+- Each group member is responsible for their own studies and attending lectures
+- Supervisor meeting will take place every Friday at **11:15** AM
+  - In needed, the time can be rescheduled via e-mail
+- Supervisor should inform the group, if the project is off course, or if deadlines cannot be upheld, in order for the group to finish without conflicts
+- Supervisor should inform the group, if he/she is prevented/late for a supervisor meeting.
+- If the group is not satisfied with the supervisor's work, the group will schedule a meeting with the supervisor, to discuss how they should proceed
+- If the group does not follow the supervisor contract, the supervisor must be able to guide the group through any conflicts
